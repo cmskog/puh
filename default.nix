@@ -15,7 +15,7 @@ writeShellScriptBin
 
   if (( $# != 2 ))
   then
-    echo Nope
+    echo "Usage: ''${0##*/} <name in fetchurl> <url in fetchurl>"
     exit 1
   fi
 
